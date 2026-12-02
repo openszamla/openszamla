@@ -14,7 +14,7 @@
     "claude",
     "codex"
   ],
-  "license": "MIT",
+  "license": "AGPL-3.0-or-later",
   "homepage": "https://github.com/openszamla/openszamla#readme",
   "repository": {
     "type": "git",

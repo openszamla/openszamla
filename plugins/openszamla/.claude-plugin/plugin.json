@@ -6,7 +6,7 @@
   "author": { "name": "OpenSzámla közreműködők", "url": "https://github.com/openszamla/openszamla" },
   "homepage": "https://github.com/openszamla/openszamla",
   "repository": "https://github.com/openszamla/openszamla",
-  "license": "MIT",
+  "license": "AGPL-3.0-or-later",
   "keywords": ["szamlazas", "szamla", "nav", "online-szamla", "invoice", "mcp"],
   "userConfig": {
     "data_dir": {

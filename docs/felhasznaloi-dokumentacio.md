@@ -7,7 +7,7 @@
 | Verzió | 0.1.1 (a futó verzió: `openszamla --version`) |
 | Működési típus | helyben futó program (`LOCAL_SOFTWARE`) |
 | Fejlesztő | OpenSzámla közreműködők – https://github.com/openszamla/openszamla |
-| Licenc | MIT (a harmadik féltől származó összetevőké: `THIRD-PARTY-NOTICES`) |
+| Licenc | GNU Affero General Public License 3.0 vagy későbbi (`AGPL-3.0-or-later`); a 0.1.1-ig kiadott változatoké MIT (a harmadik féltől származó összetevőké: `THIRD-PARTY-NOTICES`) |
 | Dokumentáció | a telepített csomag része (`docs/felhasznaloi-dokumentacio.md`); változatonként online is: `https://github.com/openszamla/openszamla/blob/v<verzió>/docs/felhasznaloi-dokumentacio.md` |
 
 Ez a dokumentum a 23/2014. (VI. 30.) NGM rendelet 10. §-a szerinti felhasználói dokumentáció: leírja

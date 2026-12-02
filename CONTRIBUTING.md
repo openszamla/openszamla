@@ -28,6 +28,7 @@ Kísérletezéshez mindig külön adatkönyvtárat használj: `OPENSZAMLA_HOME=/
 - Jogszabályi állításnál hivatkozz forrásra (njt.hu, nav.gov.hu, NAV interfész-specifikáció).
 - A felhasználónak szóló szövegek magyarul, a kód és a kommentek angolul.
 - Pénzösszeg soha nem lebegőpontos szám (`src/core/decimal.ts`).
+- A közreműködésed a projekt licence (GNU AGPL 3.0 vagy későbbi, `AGPL-3.0-or-later`) alatt kerül be.
 
 ## Pull request
 

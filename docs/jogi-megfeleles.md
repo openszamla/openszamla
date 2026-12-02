@@ -139,7 +139,11 @@ Ezekben az esetekben használj más, erre alkalmas programot vagy a NAV Online S
 
 ## Licencek
 
-Az OpenSzámla saját kódja MIT licencű ([LICENSE](../LICENSE)). A PDF-ekbe ágyazott Roboto betűkészlet
+Az OpenSzámla saját kódja a GNU Affero General Public License 3.0 vagy későbbi változata (`AGPL-3.0-or-later`)
+alatt áll ([LICENSE](../LICENSE)); a 0.1.1-ig kiadott változatok MIT licencűek. A programot bárki – cég is –
+szabadon használhatja számlázásra; aki továbbadja, vagy módosított változatát hálózaton keresztül (pl. a webes
+felületen vagy a HTTP MCP-szerveren át) másoknak nyújtja, annak a teljes forráskódot ugyanezen licenc alatt kell
+elérhetővé tennie (AGPL 13. §). A PDF-ekbe ágyazott Roboto betűkészlet
 (a pdfmake része, a Claude Desktop-bővítmény terjeszti) a SIL Open Font License 1.1 alatt áll; a NAV
 XSD-k és mintafájlok MIT licencűek. A harmadik féltől származó összetevők közleményei és
 licencszövegei: [THIRD-PARTY-NOTICES](../THIRD-PARTY-NOTICES).

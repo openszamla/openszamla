@@ -25,7 +25,7 @@ pedig gondoskodik a sorszámozásról, az ÁFA-számításról, a kötelező tar
 > sémákkal ellenőrzi), de éles NAV-környezetben és sok felhasználónál még nem bizonyított. Mielőtt éles
 > számlát állítasz ki vele: próbáld ki a NAV **teszt**környezetével, egyeztess a könyvelőddel, ments
 > rendszeresen (`openszamla backup`), és az első éles számlákat ellenőrizd a NAV Online Számla felületén.
-> A program használata a saját felelősségedre történik (MIT licenc, garancia nélkül) – lásd
+> A program használata a saját felelősségedre történik (AGPL-3.0 licenc, garancia nélkül) – lásd
 > [Fontos jogi tudnivalók](#fontos-jogi-tudnivalók) és [Korlátok](docs/jogi-megfeleles.md#amit-a-01-es-verzió-nem-tud).
 
 ## Telepítés
@@ -429,8 +429,13 @@ Architektúra: [docs/architektura.md](docs/architektura.md). Közreműködés:
 [CONTRIBUTING.md](CONTRIBUTING.md). Kódolási ügynököknek: [AGENTS.md](AGENTS.md).
 A kutatási háttéranyagok (jog, NAV API, MCP, adatformátumok): [docs/research/](docs/research/).
 
-Licenc: MIT ([LICENSE](LICENSE)). A harmadik féltől származó összetevők – köztük a PDF-ekbe ágyazott
-Roboto betűkészlet (SIL Open Font License 1.1) – licencei: [THIRD-PARTY-NOTICES](THIRD-PARTY-NOTICES).
+Licenc: GNU Affero General Public License 3.0 vagy későbbi változata (`AGPL-3.0-or-later`, [LICENSE](LICENSE));
+a 0.1.1-ig kiadott változatok MIT licencűek. A programot bárki – cég is – szabadon használhatja számlázásra;
+aki továbbadja, vagy módosított változatát hálózaton keresztül másoknak nyújtja, annak a teljes forráskódot
+ugyanezen licenc alatt kell elérhetővé tennie. Copyright (C) 2026 OpenSzámla közreműködők.
+
+A harmadik féltől származó összetevők – köztük a PDF-ekbe ágyazott Roboto betűkészlet (SIL Open Font
+License 1.1) – licencei: [THIRD-PARTY-NOTICES](THIRD-PARTY-NOTICES).
 
 ## English summary
 
@@ -442,4 +447,4 @@ invoices are immutable (SQLite triggers), numbering is gap-free, every irreversi
 requires a server-issued confirmation code, and all changes go to a hash-chained audit log.
 It runs locally (Node.js ≥ 22.13.0, built-in `node:sqlite`) and works with Claude Code, Claude
 Desktop, claude.ai custom connectors, OpenAI Codex and any MCP client (stdio or Streamable HTTP).
-Licensed under MIT. Not legal or tax advice.
+Licensed under the GNU AGPL v3.0 or later (releases up to 0.1.1: MIT). Not legal or tax advice.

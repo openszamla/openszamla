@@ -121,6 +121,19 @@ describe('release metadata', () => {
     expect(json('package-lock.json').version).toBe(pkg.version);
   });
 
+  it('states the same licence everywhere – the GNU AGPL 3.0 or later – with its full text in LICENSE', () => {
+    const SPDX = 'AGPL-3.0-or-later';
+    expect(pkg.license).toBe(SPDX);
+    expect(manifest.license).toBe(SPDX);
+    expect(json('plugins/openszamla/.claude-plugin/plugin.json').license).toBe(SPDX);
+    expect(json('package-lock.json').packages[''].license).toBe(SPDX);
+    const licence = read('LICENSE');
+    expect(licence.trimStart().startsWith('GNU AFFERO GENERAL PUBLIC LICENSE')).toBe(true);
+    expect(licence).toContain('Version 3, 19 November 2007');
+    expect(licence).toContain('13. Remote Network Interaction; Use with the GNU General Public License.');
+    for (const doc of ['README.md', 'docs/felhasznaloi-dokumentacio.md', 'docs/jogi-megfeleles.md']) expect(read(doc), doc).toContain(SPDX);
+  });
+
   it('extension and plugin options left empty do not override the NAV environment chosen in nav-setup', () => {
     const uc = manifest.user_config;
     expect(uc.nav_env.required).toBe(false);

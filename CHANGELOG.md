@@ -4,6 +4,12 @@ A formátum a [Keep a Changelog](https://keepachangelog.com/hu/1.1.0/) ajánlás
 [SemVer](https://semver.org/lang/hu/). A számlázó program azonosítója (NAV `softwareId`):
 `OPENSZAMLA-0000001`.
 
+## [Unreleased]
+
+### Licenc
+
+- A következő kiadástól a program a GNU Affero General Public License 3.0 vagy későbbi változata (`AGPL-3.0-or-later`) alatt áll; a 0.1.1-ig kiadott változatok MIT licencűek maradnak. A program használata – cégeknél is, számlázásra – ugyanúgy szabad; aki továbbadja, vagy módosított változatát hálózaton keresztül másoknak nyújtja, annak a teljes forráskódot ugyanezen licenc alatt kell elérhetővé tennie. A harmadik féltől származó összetevők licence nem változik.
+
 ## [0.1.1] – 2026-11-20
 
 A 0.1.0 újrakiadása; a program működése változatlan.
