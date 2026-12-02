@@ -436,6 +436,10 @@ export class FakeNavServer {
     const { port } = server.address() as AddressInfo;
     const nav = new FakeNavServer(server, `http://127.0.0.1:${port}/invoiceService/v3`, opts);
     server.on('request', (req, res) => {
+      // One connection per request. With keep-alive the server closes an idle connection on its own timer, and a
+      // client that sends on it at that moment gets ECONNRESET – on busy Windows CI runners a few times per run, read
+      // by the program (rightly) as NAV being unreachable, which fails tests that are about something else.
+      res.setHeader('Connection', 'close');
       void nav.handle(req, res);
     });
     return nav;
