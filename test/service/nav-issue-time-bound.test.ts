@@ -122,7 +122,9 @@ describe('NAV-3: issuing is never held up by NAV', () => {
     for (let i = 0; i < 3; i++) await issueSimple(app, { submitToNav: false });
     nav.failNext({ kind: 'MAINTENANCE' }, { operation: 'manageInvoice', times: 10 });
     const res = await app.navSync({ waitSeconds: 0 });
-    expect(calls('manageInvoice')).toBe(1);
+    // What NAV was asked and what the run said – the message of a failure on a slow CI machine.
+    const seen = JSON.stringify({ requests: nav.requests.map((r) => [r.operation, r.status, r.errorCode]), results: res.map((r) => [r.navStatus, r.messages.map((m) => `${m.code}: ${m.message}`), r.note]) });
+    expect(calls('manageInvoice'), seen).toBe(1);
     expect(res.map((r) => r.navStatus)).toEqual(['pending', 'pending', 'pending']);
     expect(res[2]?.note).toMatch(/^A NAV ebben a futásban nem érhető el \(MAINTENANCE_MODE\)/);
   });
